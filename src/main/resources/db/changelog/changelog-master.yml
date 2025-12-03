@@ -1,0 +1,4 @@
+databaseChangeLog:
+  - include:
+      file: changes/v0.0.1-SNAPSHOT/001-create-users-table-changelog.yml
+      relativeToChangelogFile: true
